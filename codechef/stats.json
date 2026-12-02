@@ -20,17 +20,26 @@
         "tier": "1★ Beginner Level"
       },
       "STRONGPWD - STRONGPWD": {
+        "category": "star1",
+        "date": "2026-12-02T15:52:24.980Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
+      "DOMSWAP - DOMSWAP": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-02T15:52:24.980Z"
+        "date": "2026-12-02T16:06:17.102Z"
       }
     },
-    "solved": 3,
-    "star1": 3,
+    "solved": 4,
+    "star1": 4,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
