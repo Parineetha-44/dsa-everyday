@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "DOMSWAP - DOMSWAP": {
+        "category": "star1",
+        "date": "2026-12-02T16:06:17.102Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "EXAMRES - EXAMRES": {
         "category": "star1",
         "date": "2026-12-02T15:42:27.919Z",
@@ -28,18 +37,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DOMSWAP - DOMSWAP": {
+      "GCDDUEL - GCDDUEL": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-02T16:06:17.102Z"
+        "date": "2026-12-02T16:09:12.700Z"
       }
     },
-    "solved": 4,
-    "star1": 4,
+    "solved": 5,
+    "star1": 5,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
