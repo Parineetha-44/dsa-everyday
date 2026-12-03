@@ -1,0 +1,16 @@
+{
+  "atcoder": {
+    "solved": 1,
+    "easy": 0,
+    "medium": 0,
+    "hard": 0,
+    "unknown": 0,
+    "shas": {
+      "abc486:abc486_a": {
+        "category": "unrated",
+        "language": "Python (CPython 3.13.7)",
+        "submissionId": "81239408"
+      }
+    }
+  }
+}
