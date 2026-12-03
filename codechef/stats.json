@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "GCDDUEL - GCDDUEL": {
+        "category": "star1",
+        "date": "2026-12-02T16:09:12.700Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "HOSTLAMPS - HOSTLAMPS": {
         "category": "star1",
         "date": "2026-12-02T15:42:49.501Z",
@@ -37,18 +46,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "GCDDUEL - GCDDUEL": {
-        "difficulty": "Beginner",
+      "PAWNRUSH - Welcome to the CodeChef AI Tutor": {
+        "difficulty": "Difficulty:216",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-02T16:09:12.700Z"
+        "displayText": "Difficulty:216",
+        "date": "2026-12-03T12:57:41.101Z"
       }
     },
-    "solved": 5,
-    "star1": 5,
+    "solved": 6,
+    "star1": 6,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
