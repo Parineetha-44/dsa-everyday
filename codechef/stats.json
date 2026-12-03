@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "DBLDROP - DBLDROP": {
+        "category": "star1",
+        "date": "2026-12-03T13:23:31.040Z",
+        "difficulty": "Difficulty:1042",
+        "displayText": "Difficulty:1042",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "DOMSWAP - DOMSWAP": {
         "category": "star1",
         "date": "2026-12-02T16:06:17.102Z",
@@ -64,18 +73,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DBLDROP - DBLDROP": {
-        "difficulty": "Difficulty:1042",
+      "ROYALTOUR - ROYALTOUR": {
+        "difficulty": "Difficulty:1333",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1042",
-        "date": "2026-12-03T13:23:31.040Z"
+        "displayText": "Difficulty:1333",
+        "date": "2026-12-03T14:06:43.244Z"
       }
     },
-    "solved": 8,
-    "star1": 8,
+    "solved": 9,
+    "star1": 9,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
