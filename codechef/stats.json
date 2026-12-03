@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "EXACTKMOVES - Welcome to the CodeChef AI Tutor": {
+        "category": "star1",
+        "date": "2026-12-03T13:04:15.117Z",
+        "difficulty": "Difficulty:620",
+        "displayText": "Difficulty:620",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "EXAMRES - EXAMRES": {
         "category": "star1",
         "date": "2026-12-02T15:42:27.919Z",
@@ -55,18 +64,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EXACTKMOVES - Welcome to the CodeChef AI Tutor": {
-        "difficulty": "Difficulty:620",
+      "DBLDROP - DBLDROP": {
+        "difficulty": "Difficulty:1042",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:620",
-        "date": "2026-12-03T13:04:15.117Z"
+        "displayText": "Difficulty:1042",
+        "date": "2026-12-03T13:23:31.040Z"
       }
     },
-    "solved": 7,
-    "star1": 7,
+    "solved": 8,
+    "star1": 8,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
