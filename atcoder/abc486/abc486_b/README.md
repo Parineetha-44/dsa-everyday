@@ -1,0 +1,9 @@
+# B - Player Substitution Editorial
+
+[Problem statement](https://atcoder.jp/contests/abc486/tasks/abc486_b)
+
+**Language:** Python (CPython 3.13.7)
+
+## Problem Statement
+
+Score : 200 200 points Problem Statement A sports match is being played. At the start of the match, 𝑁 N players are on the field, and their uniform numbers are 𝐴 1 , … , 𝐴 𝑁 A 1 ​ ,…,A N ​ . Between the start and the end of the match, 𝑀 M substitutions were made. In the 𝑖 i-th substitution, the player with uniform number 𝑋 𝑖 X i ​ on the field was replaced by the player with uniform number 𝑌 𝑖 Y i ​ on the bench. Find the uniform numbers of the players on the field at the end of the match. Constraints 1 ≤ 𝑁 ≤ 100 1≤N≤100 1 ≤ 𝐴 𝑖 ≤ 100 1≤A i ​ ≤100 The 𝐴 𝑖 A i ​ are pairwise distinct. 1 ≤ 𝑀 ≤ 100 1≤M≤100 1 ≤ 𝑋 𝑖 , 𝑌 𝑖 ≤ 100 1≤X i ​ ,Y i ​ ≤100 At the time of the 𝑖 i-th substitution, the player with uniform number 𝑋 𝑖 X i ​ is on the field, and the player with uniform number 𝑌 𝑖 Y i ​ is not on the field. All input values are integers. Input The input is given from Standard Input in the following format: 𝑁 N 𝑀 M 𝐴 1 A 1 ​ … … 𝐴 𝑁 A N ​ 𝑋 1 X 1 ​ 𝑌 1 Y 1 ​ ⋮ ⋮ 𝑋 𝑀 X M ​ 𝑌 𝑀 Y M ​ Output Print the uniform numbers of the players on the field at the end of the match in ascending order, separated by spaces. Sample Input 1Copy Copy 3 3 3 1 4 3 2 2 5 1 8 Sample Output 1Copy Copy 4 5 8 At the start of the match, the uniform numbers of the players on the field are 1 , 3 , 4 1,3,4. After the 1 1-st substitution, the uniform numbers of the players on the field are 1 , 2 , 4 1,2,4. After the 2 2-nd substitution, the uniform numbers of the players on the field are 1 , 4 , 5 1,4,5. After the 3 3-rd substitution, the uniform numbers of the players on the field are 4 , 5 , 8 4,5,8. Sample Input 2Copy Copy 1 4 1 1 2 2 1 1 2 2 1 Sample Output 2Copy Copy 1 A player with the same uniform number may enter the field again.
