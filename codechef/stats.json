@@ -64,6 +64,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "ROYALTOUR - ROYALTOUR": {
+        "category": "star1",
+        "date": "2026-12-03T14:06:43.244Z",
+        "difficulty": "Difficulty:1333",
+        "displayText": "Difficulty:1333",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "STRONGPWD - STRONGPWD": {
         "category": "star1",
         "date": "2026-12-02T15:52:24.980Z",
@@ -73,18 +82,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ROYALTOUR - ROYALTOUR": {
-        "difficulty": "Difficulty:1333",
+      "CHDATA - CHDATA": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1333",
-        "date": "2026-12-03T14:06:43.244Z"
+        "displayText": "Beginner",
+        "date": "2026-12-07T14:31:32.736Z"
       }
     },
-    "solved": 9,
-    "star1": 9,
+    "solved": 10,
+    "star1": 10,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
