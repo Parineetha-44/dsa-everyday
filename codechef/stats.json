@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "CHDATA - CHDATA": {
+        "category": "star1",
+        "date": "2026-12-07T14:31:32.736Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DBLDROP - DBLDROP": {
         "category": "star1",
         "date": "2026-12-03T13:23:31.040Z",
@@ -82,18 +91,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHDATA - CHDATA": {
+      "GEVILY19 - GEVILY19": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-07T14:31:32.736Z"
+        "date": "2026-12-07T14:33:11.126Z"
       }
     },
-    "solved": 10,
-    "star1": 10,
+    "solved": 11,
+    "star1": 11,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
