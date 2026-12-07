@@ -1,9 +1,9 @@
 {
   "hackerrank": {
-    "solved": 2,
+    "solved": 3,
     "easy": 1,
     "medium": 1,
-    "hard": 0,
+    "hard": 1,
     "unknown": 0,
     "shas": {
       "ctci-array-left-rotation": {
@@ -17,6 +17,12 @@
         "category": "medium",
         "language": "Python 3",
         "date": "2026-12-07T10:05:37.957Z"
+      },
+      "crush": {
+        "difficulty": "Hard",
+        "category": "hard",
+        "language": "Python 3",
+        "date": "2026-12-07T10:50:33.890Z"
       }
     }
   }
