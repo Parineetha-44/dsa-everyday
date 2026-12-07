@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 4,
-    "easy": 2,
+    "solved": 5,
+    "easy": 3,
     "medium": 1,
     "hard": 1,
     "unknown": 0,
@@ -29,6 +29,12 @@
         "category": "easy",
         "language": "Python 3",
         "date": "2026-12-07T10:54:00.160Z"
+      },
+      "ctci-ransom-note": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-12-07T11:49:37.406Z"
       }
     }
   }
