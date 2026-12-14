@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 6,
-    "easy": 3,
+    "solved": 7,
+    "easy": 4,
     "medium": 2,
     "hard": 1,
     "unknown": 0,
@@ -41,6 +41,12 @@
         "category": "medium",
         "language": "Python 3",
         "date": "2026-12-13T08:06:19.355Z"
+      },
+      "reverse-a-linked-list": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-12-14T01:35:37.122Z"
       }
     }
   }
