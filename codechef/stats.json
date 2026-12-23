@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "DEDET - DEDET": {
+        "category": "star1",
+        "date": "2026-12-07T14:39:06.274Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DOMSWAP - DOMSWAP": {
         "category": "star1",
         "date": "2026-12-02T16:06:17.102Z",
@@ -100,18 +109,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DEDET - DEDET": {
+      "TWOCOUPONS - TWOCOUPONS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-07T14:39:06.274Z"
+        "date": "2026-12-23T14:50:50.077Z"
       }
     },
-    "solved": 12,
-    "star1": 12,
+    "solved": 13,
+    "star1": 13,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
