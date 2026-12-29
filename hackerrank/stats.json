@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 7,
-    "easy": 4,
+    "solved": 8,
+    "easy": 5,
     "medium": 2,
     "hard": 1,
     "unknown": 0,
@@ -47,6 +47,12 @@
         "category": "easy",
         "language": "Python 3",
         "date": "2026-12-14T01:35:37.122Z"
+      },
+      "making-anagrams": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-12-29T17:44:21.769Z"
       }
     }
   }
