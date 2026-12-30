@@ -109,6 +109,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SHORTYR - SHORTYR": {
+        "category": "star1",
+        "date": "2026-12-30T15:42:58.643Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "STRONGPWD - STRONGPWD": {
         "category": "star1",
         "date": "2026-12-02T15:52:24.980Z",
@@ -136,18 +145,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SHORTYR - SHORTYR": {
+      "DBLSCAN - DBLSCAN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T15:42:58.643Z"
+        "date": "2026-12-30T15:49:23.731Z"
       }
     },
-    "solved": 16,
-    "star1": 16,
+    "solved": 17,
+    "star1": 17,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
