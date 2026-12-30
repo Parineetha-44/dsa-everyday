@@ -118,6 +118,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SUMOFDIST - SUMOFDIST": {
+        "category": "star1",
+        "date": "2026-12-23T14:59:37.438Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "TWOCOUPONS - TWOCOUPONS": {
         "category": "star1",
         "date": "2026-12-23T14:50:50.077Z",
@@ -127,18 +136,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SUMOFDIST - SUMOFDIST": {
+      "SHORTYR - SHORTYR": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:59:37.438Z"
+        "date": "2026-12-30T15:42:58.643Z"
       }
     },
-    "solved": 15,
-    "star1": 15,
+    "solved": 16,
+    "star1": 16,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
