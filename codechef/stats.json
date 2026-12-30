@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "DBLSCAN - DBLSCAN": {
+        "category": "star1",
+        "date": "2026-12-30T15:49:23.731Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DEDET - DEDET": {
         "category": "star1",
         "date": "2026-12-07T14:39:06.274Z",
@@ -145,18 +154,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DBLSCAN - DBLSCAN": {
+      "BONUSQ - BONUSQ": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T15:49:23.731Z"
+        "date": "2026-12-30T15:54:11.574Z"
       }
     },
-    "solved": 17,
-    "star1": 17,
+    "solved": 18,
+    "star1": 18,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
